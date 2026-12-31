@@ -1,7 +1,7 @@
 {
   "servers": [
     { "name": "CityPvP.DE", "ip": "CityPvP.DE", "version": "26.3" },
-    { "name": "UniCat", "ip": "mc-unicat.de", "version": "auto" }
+    { "name": "UniCat", "ip": "mc-unicat.de", "version": "auto" },
     { "name": "BlockBuild", "ip": "blockbuild.eu", "version": "26.3" }
   ]
 }
